@@ -16,7 +16,7 @@ Deploy: import the repo in Vercel and keep the defaults (it detects Vite).
 
 | What | Where |
 | --- | --- |
-| What I teach (tracks), session steps, teaching rules, ways to learn, free guides, training and awards | `src/data/teaching.js` |
+| What I teach (tracks), session steps, teaching rules, ways to learn, training and awards | `src/data/teaching.js` |
 | What each project teaches | `src/data/teaching.js` → `lessons` (keyed by project id) |
 | Name, headline, email, phone, WhatsApp, Instagram, LinkedIn, GitHub | `src/lib/data.js` → `profile` |
 | Journey (`teaches` = what that role brings to a lesson) | `src/lib/data.js` → `experience` |
@@ -31,6 +31,6 @@ Adding a project: add it to `projects.json`, add its id to `allProjectsOrder`, a
 `featured: true` plus `featured_order` puts it in "Projects I teach from".
 
 ## Routes
-`/` home · `/project/:id` · `/journey/:id` · `/posts/ai-applications` free AI guide (short link `/ai-guide`)
+`/` home · `/project/:id` · `/journey/:id`
 
 Colours are CSS variables at the top of `src/index.css`.

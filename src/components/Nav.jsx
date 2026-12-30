@@ -7,7 +7,7 @@ import { waLink } from './FloatingContact'
 const links = [
   { href: '/#teach', label: 'What I teach' },
   { href: '/#work', label: 'Projects' },
-  { href: '/#learn', label: 'Free guides' },
+  { href: '/#lesson', label: 'Try a lesson' },
   { href: '/#experience', label: 'Journey' },
   { href: '/#contact', label: 'Contact' },
 ]
@@ -17,7 +17,6 @@ const mobileLinks = [
   { href: '/#lesson', label: 'Try a lesson' },
   { href: '/#work', label: 'Projects I teach from' },
   { href: '/#process', label: 'How a session runs' },
-  { href: '/#learn', label: 'Learn for free' },
   { href: '/#chatbots', label: 'AI chatbots' },
   { href: '/#archive', label: 'My coding world' },
   { href: '/#explorations', label: 'UI/UX explorations' },

@@ -1,7 +1,6 @@
 import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { motion, useMotionValue, useReducedMotion, useScroll, useTransform } from 'framer-motion'
-import { Link } from 'react-router-dom'
-import { ArrowDownRight, BookOpen, Github, Instagram, Linkedin, MapPin } from 'lucide-react'
+import { ArrowDownRight, Play, Github, Instagram, Linkedin, MapPin } from 'lucide-react'
 import { projects } from '../lib/data'
 
 const EASE = [0.2, 0.7, 0.1, 1]
@@ -208,7 +207,7 @@ export default function Hero({ profile, started }) {
           </motion.div>
           <div className={`mt-6 flex gap-3 ${swap ? 'invisible' : 'pointer-events-auto'}`}>
             <a href="#teach" tabIndex={swap ? -1 : undefined} className="btn-primary whitespace-nowrap">What I teach <ArrowDownRight size={16} /></a>
-            <Link to="/posts/ai-applications" tabIndex={swap ? -1 : undefined} className="btn-ghost whitespace-nowrap bg-bg/70"><BookOpen size={15} /> Free guide</Link>
+            <a href="#lesson" tabIndex={swap ? -1 : undefined} className="btn-ghost whitespace-nowrap bg-bg/70"><Play size={15} /> Try a lesson</a>
             <Socials profile={profile} tab={swap ? -1 : undefined} />
           </div>
         </motion.div>
@@ -289,7 +288,7 @@ export default function Hero({ profile, started }) {
             </motion.div>
             <div ref={mBtnsRef} className="mt-4 flex gap-3">
               <a href="#teach" className="btn-primary flex-1 justify-center whitespace-nowrap px-3 text-[13px]">What I teach <ArrowDownRight size={16} /></a>
-              <Link to="/posts/ai-applications" className="btn-ghost flex-1 justify-center whitespace-nowrap px-3 text-[13px]"><BookOpen size={15} /> Free guide</Link>
+              <a href="#lesson" className="btn-ghost flex-1 justify-center whitespace-nowrap px-3 text-[13px]"><Play size={15} /> Try a lesson</a>
             </div>
           </div>
         </motion.div>

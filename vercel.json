@@ -1,6 +1,3 @@
 {
-  "redirects": [
-    { "source": "/ai-guide", "destination": "/posts/ai-applications", "permanent": false }
-  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

@@ -1,10 +1,9 @@
-import { BrowserRouter, Navigate, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import FloatingContact from './components/FloatingContact'
 import { profile } from './lib/data'
 import Portfolio from './pages/Portfolio'
 import ProjectDetail from './pages/ProjectDetail'
 import JourneyDetail from './pages/JourneyDetail'
-import AiGuide from './pages/AiGuide'
 
 export default function App() {
   return (
@@ -15,8 +14,6 @@ export default function App() {
           <Route path="/" element={<Portfolio />} />
           <Route path="/project/:id" element={<ProjectDetail />} />
           <Route path="/journey/:id" element={<JourneyDetail />} />
-          <Route path="/posts/ai-applications" element={<AiGuide />} />
-          <Route path="/ai-guide" element={<Navigate to="/posts/ai-applications" replace />} />
           <Route path="*" element={<Portfolio />} />
         </Routes>
       </div>

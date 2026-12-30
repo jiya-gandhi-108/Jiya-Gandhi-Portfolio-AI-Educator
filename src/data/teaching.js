@@ -1,4 +1,4 @@
-// Everything about teaching lives here: tracks, lesson takeaways per project, guides, formats, credentials.
+// Everything about teaching lives here: tracks, lesson takeaways per project, formats, credentials.
 // Projects themselves stay in projects.json.
 
 // "What I teach". `project` = id in projects.json, used as the worked example for the track.
@@ -237,19 +237,6 @@ export const lessons = {
       'Run long AI jobs in the background.',
     ],
   },
-}
-
-// Free lessons: the guide page and jump links into it
-export const guide = {
-  to: '/posts/ai-applications',
-  title: 'How to build better AI applications',
-  desc: 'A plain-English guide to RAG, chunking, embeddings, search, testing and launching an AI app. Starter code included.',
-  image: '/assets/ai-guide-cover.jpg',
-  parts: [
-    { hash: '#setup', title: 'Build your first RAG app', desc: 'One Python file, about 30 minutes.' },
-    { hash: '#evaluation', title: 'Test an AI app properly', desc: 'Make a small test set and see what breaks.' },
-    { hash: '#words', title: 'Every AI term, explained', desc: 'From tokens to prompt injection.' },
-  ],
 }
 
 // "Learn with me": ways to learn

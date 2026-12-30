@@ -14,7 +14,6 @@ import Skills from '../components/Skills'
 import Invite from '../components/Invite'
 import Tracks from '../components/Tracks'
 import MiniLesson from '../components/MiniLesson'
-import Guides from '../components/Guides'
 import Contact from '../components/Contact'
 import { profile, projects, experience, pitch, featuredProjects, chatbotProjects, explorationProjects, worldProjects, allProjectsOrder } from '../lib/data'
 import WorkRoute from '../components/WorkRoute'
@@ -67,7 +66,6 @@ export default function Portfolio() {
         <Projects projects={featuredProjects} />
         <Process />
         <WorkRoute projects={projects} />
-        <Guides profile={profile} />
         <ChatbotsSection projects={chatbotProjects} />
         <CodingWorld projects={worldProjects} />
         <ExplorationsSection projects={explorationProjects} />

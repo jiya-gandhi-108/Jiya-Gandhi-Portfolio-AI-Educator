@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
 import { ArrowRight, Check, X } from 'lucide-react'
+import { openTrack } from './Tracks'
 import { questions, run, sizes } from '../lib/miniRag'
 import { FadeUp, MaskHeading } from './Motion'
 
@@ -65,10 +65,10 @@ export default function MiniLesson() {
           </div>
         </div>
 
-        <Link to="/posts/ai-applications#chunking" className="group mt-10 inline-flex items-center gap-2 font-display text-lg font-800 text-black">
-          <span className="underline decoration-black/30 decoration-2 underline-offset-[6px] group-hover:decoration-black">Read the full lesson on chunking</span>
+        <a href="#teach" onClick={(e) => { e.preventDefault(); openTrack('rag') }} className="group mt-10 inline-flex items-center gap-2 font-display text-lg font-800 text-black">
+          <span className="underline decoration-black/30 decoration-2 underline-offset-[6px] group-hover:decoration-black">See what else is in the RAG topic</span>
           <ArrowRight size={20} className="transition-transform group-hover:translate-x-1" />
-        </Link>
+        </a>
       </div>
     </section>
   )
