@@ -34,7 +34,7 @@ export default function JourneyDetail() {
         {entry && (
           <motion.article initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
             <h1 className="mt-10 font-display text-[clamp(2.3rem,6.5vw,5rem)] font-900 uppercase leading-[0.92] tracking-[-0.04em] text-ink">{entry.role}</h1>
-            <p className="mt-3 font-display text-2xl font-700 normal-case tracking-[-0.02em] text-accent sm:text-3xl">@ {entry.org}</p>
+            <p className="mt-3 font-display text-2xl font-700 normal-case tracking-[-0.02em] text-accent sm:text-3xl">{entry.orgLine || `@ ${entry.org}`}</p>
             <p className="date mt-4 text-ink/80">{entry.period}{entry.location ? ` · ${entry.location}` : ''}</p>
 
             {entry.desc && <p className="bar mt-10 max-w-2xl text-lg leading-relaxed text-ink/85">{entry.desc}</p>}
@@ -59,7 +59,7 @@ export default function JourneyDetail() {
 
             {entry.stack?.length > 0 && (
               <section className="mt-14">
-                <h2 className="h-card text-2xl sm:text-3xl">Tools I used there</h2>
+                <h2 className="h-card text-2xl sm:text-3xl">Topics and tools</h2>
                 <ul className="mt-5 flex flex-wrap gap-2">
                   {entry.stack.map((s) => <li key={s} className="rounded-full border border-line px-3 py-1.5 text-[13px] font-500 text-ink/80">{s}</li>)}
                 </ul>
@@ -75,7 +75,7 @@ export default function JourneyDetail() {
                       <div className="min-w-0">
                         <p className="date text-accent">{o.period}</p>
                         <p className="h-card mt-2 text-lg transition-colors group-hover:text-accent">{o.role}</p>
-                        <p className="mt-0.5 text-base text-ink/60">@ {o.org}</p>
+                        <p className="mt-0.5 text-base text-ink/60">{o.orgLine || `@ ${o.org}`}</p>
                       </div>
                       <ArrowUpRight size={22} className="shrink-0 text-muted group-hover:text-accent" />
                     </Link>

@@ -12,6 +12,7 @@ import Principles from '../components/Principles'
 import Experience from '../components/Experience'
 import Skills from '../components/Skills'
 import Invite from '../components/Invite'
+import Taught from '../components/Taught'
 import Tracks from '../components/Tracks'
 import MiniLesson from '../components/MiniLesson'
 import Contact from '../components/Contact'
@@ -61,6 +62,7 @@ export default function Portfolio() {
       <main>
         <Hero profile={profile} started={revealDone} />
         <About text={pitch} />
+        <Taught />
         <Tracks />
         <MiniLesson />
         <Projects projects={featuredProjects} />

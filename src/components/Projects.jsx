@@ -3,7 +3,7 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowUpRight, Github, ExternalLink, FileText, GraduationCap } from 'lucide-react'
 import { MaskHeading, ClipReveal, FadeUp } from './Motion'
 import { categoryOf, onImgError } from '../lib/data'
-import { lessons } from '../data/teaching'
+import { lessons, solved } from '../data/teaching'
 
 const toList = (v) => (Array.isArray(v) ? v : String(v || '').split(/[,|]/).map((s) => s.trim()).filter(Boolean))
 export const initials = (t) => t.split(' ').map((w) => w[0]).join('').slice(0, 3)
@@ -66,7 +66,16 @@ function ProjectRow({ project, index }) {
           <Link to={`/project/${project.id}`} className="group block">
             <h3 className={`h-card text-[clamp(1.8rem,3.3vw,2.9rem)] transition-colors ${L ? 'text-black group-hover:text-black/65' : 'group-hover:text-accent'}`}>{project.title}</h3>
           </Link>
-          <p className={`mt-5 max-w-xl text-[17px] leading-relaxed ${L ? 'text-black/75' : 'text-ink/80'}`}>{project.summary || project.built || project.subtitle}</p>
+          {solved[project.id] ? (
+            <dl className="mt-6 max-w-xl space-y-4 text-[17px] leading-relaxed">
+              {[['The problem', solved[project.id][0]], ['What changed', solved[project.id][1]]].map(([k, v]) => (
+                <div key={k}>
+                  <dt className={`font-display font-800 ${L ? 'text-black' : 'text-accent'}`}>{k}</dt>
+                  <dd className={L ? 'text-black/75' : 'text-ink/80'}>{v}</dd>
+                </div>
+              ))}
+            </dl>
+          ) : <p className={`mt-5 max-w-xl text-[17px] leading-relaxed ${L ? 'text-black/75' : 'text-ink/80'}`}>{project.summary || project.built || project.subtitle}</p>}
           <LessonLine project={project} light={L} className="mt-5 max-w-xl text-[17px]" />
           {stack.length > 0 && <StackTags items={stack.slice(0, 7)} className="mt-5" light={L} />}
           <div className="mt-7 flex flex-wrap items-center gap-2 sm:gap-3">
@@ -112,9 +121,9 @@ export default function Projects({ projects = [] }) {
   if (!projects.length) return null
   return (
     <section id="work" className="wrap py-16 sm:py-24">
-      <MaskHeading text="Projects I teach from" accent={[2]} />
+      <MaskHeading text="Real problems, solved" accent={[2]} />
       <FadeUp>
-        <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/70">No toy examples. I built these end to end, so I can show you what worked and what I had to fix.</p>
+        <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/70">I teach from work that fixed something. Here’s what was wrong, what changed, and what you can learn from it.</p>
       </FadeUp>
       <div className="mt-10">
         {projects.map((p, i) => <ProjectRow key={p.id} project={p} index={i} />)}

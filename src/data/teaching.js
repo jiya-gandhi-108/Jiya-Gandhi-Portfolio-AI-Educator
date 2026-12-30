@@ -1,8 +1,51 @@
 // Everything about teaching lives here: tracks, lesson takeaways per project, formats, credentials.
 // Projects themselves stay in projects.json.
 
+// "Who I've taught", next to the student count (profile.students in lib/data.js)
+export const taught = [
+  { title: 'Students', desc: 'AI tools, AI automation, and coding in languages like Python and Java. From first steps to building something of their own.' },
+  { title: 'Businesses', desc: 'How AI automation can run parts of their internal operations and cut down the manual work their teams do.' },
+  { title: 'Companies choosing AI', desc: 'I’ve worked as an AI counsellor for companies, helping them see where AI fits, where it doesn’t, and what to do first.' },
+  { title: 'Personal brands', desc: 'Personal branding: what to say, how to show your work, and how AI tools can make it easier to keep going.' },
+]
+
+// Featured projects, told as problem and result
+export const solved = {
+  'a67bb871-153d-4c0d-93cf-356193233e83': ['Recruiters spent hours calling candidates and typing up every call.', 'AI makes the first call and files a summary with a rating, so recruiters go straight to the good candidates.'],
+  '1e75e24a-a587-46d2-84dc-1a1d47b9254d': ['Sales teams read every enquiry by hand, and good leads went cold.', 'Each lead is read, scored and explained, with a reply drafted and a follow-up scheduled.'],
+  resolveai: ['Support bots gave generic answers or passed everything to a person.', 'AI checks the real policy and order before it answers, and a person approves anything risky.'],
+  '99c8903d-8e87-4313-b9bd-f07e7d68f6eb': ['Coding together meant screen sharing, with only one person typing.', 'A whole group writes in the same file live, with chat next to the code.'],
+  'gd-admin-dashboard': ['Leads, website edits and pricing all needed a developer or a spreadsheet.', 'The team runs everything from one dashboard, without touching code.'],
+}
+
 // "What I teach". `project` = id in projects.json, used as the worked example for the track.
 export const tracks = [
+  {
+    id: 'tools',
+    title: 'AI tools for everyday work',
+    line: 'The topic I teach most. Pick the right tool, use it well, and get your time back.',
+    learn: [
+      'What ChatGPT, Claude and Gemini are each good at',
+      'Using AI for writing, research, planning and content',
+      'Checking an answer before you trust it',
+      'What you should never paste into an AI tool',
+    ],
+    build: 'Your own set of prompts and tools for the work you repeat every week.',
+    project: '4a63acaa-c08b-47fa-8d1e-073ad33b7143',
+  },
+  {
+    id: 'automation',
+    title: 'AI automation for businesses',
+    line: 'Find the manual work inside your operations, then teach your team to automate it.',
+    learn: [
+      'Finding the tasks that eat your team’s time',
+      'Connecting your apps with n8n, and spotting which steps need AI and which only need a rule',
+      'Handling errors, so a workflow doesn’t fail quietly',
+      'Keeping a person in charge of the risky steps',
+    ],
+    build: 'A workflow that catches an enquiry, sorts it and drafts the reply.',
+    project: 'gd-website-chatbot',
+  },
   {
     id: 'prompting',
     title: 'Prompting and LLM basics',
@@ -30,19 +73,6 @@ export const tracks = [
     project: 'whatsapp-ai-chatbot',
   },
   {
-    id: 'automation',
-    title: 'Automation with n8n',
-    line: 'Connect the apps you already use, and add AI only at the steps that need it.',
-    learn: [
-      'Triggers, webhooks and how apps pass data to each other',
-      'Spotting which steps need AI and which only need a rule',
-      'Handling errors, so a workflow doesn’t fail quietly',
-      'Keeping a person in charge of the risky steps',
-    ],
-    build: 'A workflow that catches an enquiry, sorts it and drafts the reply.',
-    project: 'gd-website-chatbot',
-  },
-  {
     id: 'agents',
     title: 'AI agents',
     line: 'When the steps change every time, let the AI plan. Then put limits on it.',
@@ -67,6 +97,19 @@ export const tracks = [
     ],
     build: 'A voice agent that asks five questions and writes up the answers.',
     project: 'a67bb871-153d-4c0d-93cf-356193233e83',
+  },
+  {
+    id: 'coding',
+    title: 'Coding with Python and Java',
+    line: 'Start from zero and learn to think in code, with AI as a helper and not a shortcut.',
+    learn: [
+      'Variables, loops, functions and objects, one small step at a time',
+      'Reading an error and fixing it yourself',
+      'Using AI to explain code without letting it do the learning',
+      'Going from small scripts to a working app',
+    ],
+    build: 'A small program that solves a problem you actually have.',
+    project: '99c8903d-8e87-4313-b9bd-f07e7d68f6eb',
   },
   {
     id: 'shipping',
@@ -243,8 +286,8 @@ export const lessons = {
 export const formats = [
   { title: 'Hands-on workshop', desc: 'One topic, laptops open. Everyone leaves with something that runs.' },
   { title: 'College or school session', desc: 'AI for students, from the first prompt to a first project.' },
-  { title: 'Team training', desc: 'AI and automation taught with examples from your team’s own work.' },
-  { title: 'Project mentoring', desc: 'You’re building something. I help you understand it and get it finished.' },
+  { title: 'Team training', desc: 'Your team learns to automate its own manual work, using its real tasks.' },
+  { title: 'AI counselling for companies', desc: 'We look at how you work today and decide what AI should take over first.' },
 ]
 
 // "How a session runs": 5 steps

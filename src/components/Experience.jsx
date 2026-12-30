@@ -2,7 +2,7 @@ import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform, useReducedMotion } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
-import { experience as allExperience, profile } from '../lib/data'
+import { experience as allExperience } from '../lib/data'
 import { training } from '../data/teaching'
 import { MaskHeading, FadeUp } from './Motion'
 
@@ -17,7 +17,7 @@ export default function Experience({ items }) {
   return (
     <section id="experience" className="wrap py-16 sm:py-24">
       <MaskHeading text="The journey so far" accent={[3]} />
-      <p className="mt-5 max-w-lg text-base text-ink/65">I learned this by building it at work. That&apos;s what I bring into every lesson.{profile.students && ` ${profile.students} students taught so far.`}</p>
+      <p className="mt-5 max-w-lg text-base text-ink/65">I teach, I train teams, and I&apos;ve built the things I teach. Here&apos;s where it comes from.</p>
 
       <div ref={ref} className="relative mt-12 pl-10 sm:pl-12">
         <span aria-hidden className="absolute bottom-0 left-[11px] top-0 w-[2px] bg-line" />
@@ -34,7 +34,7 @@ export default function Experience({ items }) {
                 </div>
                 <div>
                   <h3 className="h-card text-[clamp(1.35rem,2.4vw,1.9rem)]">{e.role}</h3>
-                  <p className="mt-1.5 font-display text-lg font-600 normal-case tracking-[-0.01em] text-ink/60 sm:text-xl">@ {e.org}</p>
+                  <p className="mt-1.5 font-display text-lg font-600 normal-case tracking-[-0.01em] text-ink/60 sm:text-xl">{e.orgLine || `@ ${e.org}`}</p>
                   <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink/75">{e.summary || e.desc}</p>
                   {e.teaches && <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink"><span className="font-700 text-accent">What I teach from it:</span> {e.teaches}</p>}
                   <Link to={`/journey/${e.id}`}

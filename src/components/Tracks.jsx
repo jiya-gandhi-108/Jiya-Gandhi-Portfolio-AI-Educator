@@ -66,7 +66,7 @@ export default function Tracks() {
     <section id="teach" className="wrap py-16 sm:py-24">
       <MaskHeading text="What I teach" accent={[2]} />
       <FadeUp>
-        <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/70">Six topics, from your first prompt to an app that’s live. Start wherever you are.</p>
+        <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/70">Eight topics, from everyday AI tools to an app that’s live. Start wherever you are.</p>
       </FadeUp>
       <div className="mt-10 border-t border-line">
         {tracks.map((t) => {

@@ -10,7 +10,7 @@ export const profile = {
   // Shown big in the second stage of the hero.
   roles: ['Generative AI Trainer', 'AI Educator'],
   // Students taught, e.g. '50+'. Shows in the hero and Journey once filled in; leave '' to hide.
-  students: '',
+  students: '50+',
   location: 'Delhi, India',
   // Hero headline: three lines, alternating lime / white / lime.
   headline: ['I make AI make sense,', 'then help you build', 'something real'],
@@ -26,7 +26,6 @@ export const profile = {
   github_url: 'https://github.com/jiya-gandhi-108',
   linkedin_url: 'https://www.linkedin.com/in/jiya-gandhi108',
   instagram_url: 'https://www.instagram.com/jiya.codes',
-  // engineering CV, linked in Contact only
   resume_url: '/Jiya_Gandhi_Resume.pdf',
   avatar_url: '/assets/jiya.jpg',
   // Background-removed portrait used in the hero. Replace this file to change the photo.
@@ -38,7 +37,7 @@ export const mailLink = `mailto:${profile.email}?subject=${encodeURIComponent('I
 
 // The pitch, shown as the scroll-highlight paragraph under the hero.
 export const pitch =
-  'AI isn’t magic and it isn’t only for engineers. I open up a working project, show you why every part is there, and stay with you while you build your own.'
+  'I’ve taught students to use AI tools and shown businesses how to hand their manual work to AI. You don’t just watch. You leave with something that works.'
 
 // Skills grouped for the Stack section. Icon names are resolved in Skills.jsx.
 // Skills & stack (matches the CV's Core Skills).
@@ -48,6 +47,7 @@ export const skillGroups = [
   {
     label: 'Languages', icon: 'Braces',
     items: [
+      { name: 'Java', match: [] },
       { name: 'JavaScript', match: ['javascript', 'vanilla js', 'react', 'node', 'express', 'next.js', 'ajax', 'socket.io'] },
       { name: 'TypeScript' },
       { name: 'Python', match: ['python', 'fastapi'] },
@@ -144,6 +144,24 @@ export function projectsForSkill(skill) {
 // My Journey, newest first (matches the CV in public/Jiya_Gandhi_Resume.pdf).
 // `summary` = the one-liner on the home page. `teaches` = what that role brings to a lesson. Everything else shows on /journey/:id.
 export const experience = [
+  {
+    id: 'ai-educator',
+    role: 'AI Educator & Counsellor',
+    org: 'Students, teams and companies',
+    orgLine: 'With students, teams and companies',
+    period: '50+ students taught',
+    summary: 'I teach AI tools, automation and coding, and counsel companies on where AI can take over manual work.',
+    desc: 'Teaching is the main thing I do with AI. Students learn to use it and build with it. Businesses learn to automate the work that slows them down.',
+    points: [
+      'Taught 50+ students, mainly how to use AI tools well, along with AI automation.',
+      'Taught coding in languages like Python and Java.',
+      'Taught businesses how AI automation can run parts of their internal operations and reduce manual work.',
+      'Worked as an AI counsellor for companies, helping them work out where AI fits.',
+      'Helped businesses move into AI automation, from the first idea to a workflow they use.',
+      'Worked on personal branding, including how to present your work and skills online.',
+    ],
+    stack: ['AI tools', 'AI automation', 'n8n', 'Prompt Engineering', 'Python', 'Java', 'Personal branding'],
+  },
   {
     id: 'growing-digitally',
     role: 'AI Educator & AI Engineer',

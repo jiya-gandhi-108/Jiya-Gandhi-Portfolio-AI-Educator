@@ -25,7 +25,7 @@ Deploy: import the repo in Vercel and keep the defaults (it detects Vite).
 | Which projects show in which section | `src/lib/data.js` → `chatbotProjects`, `explorationProjects`, `worldProjects`, `allProjectsOrder` |
 | The one-minute lesson (document, questions, search) | `src/lib/miniRag.js` |
 | Learning route map | `STOPS` in `src/components/WorkRoute.jsx` |
-| Portrait / CV | `public/assets/jiya-cutout.webp`, `public/Jiya_Gandhi_Resume.pdf` |
+| Portrait / CV | `public/assets/jiya-cutout.webp`, `public/Jiya_Gandhi_Resume.pdf` (source: `resume/resume.html`) |
 
 Adding a project: add it to `projects.json`, add its id to `allProjectsOrder`, and add a `lessons` entry.
 `featured: true` plus `featured_order` puts it in "Projects I teach from".

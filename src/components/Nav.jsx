@@ -13,9 +13,10 @@ const links = [
 ]
 const mobileLinks = [
   { href: '/#top', label: 'Home' },
+  { href: '/#taught', label: 'Who I\'ve taught' },
   { href: '/#teach', label: 'What I teach' },
   { href: '/#lesson', label: 'Try a lesson' },
-  { href: '/#work', label: 'Projects I teach from' },
+  { href: '/#work', label: 'Real problems, solved' },
   { href: '/#process', label: 'How a session runs' },
   { href: '/#chatbots', label: 'AI chatbots' },
   { href: '/#archive', label: 'My coding world' },
