@@ -198,7 +198,7 @@ export default function Hero({ profile, started }) {
           <motion.div style={{ height: statsH, opacity: statsO }} className="overflow-hidden">
             <div className="pt-8">
               <p className={`font-display text-[clamp(1.6rem,2.4vw,2.4rem)] font-800 leading-none ${B}`}>
-                <span className={A}>{projects.length}</span> real builds to learn from
+                <span className={A}>{profile.students || projects.length}</span> {profile.students ? 'students taught' : 'real builds to learn from'}
               </p>
               <p className={`mt-3 flex items-center gap-2 text-base ${swap ? 'text-accent' : 'text-ink/70'}`}>
                 <MapPin size={16} className={A} /> {profile.location}
@@ -282,7 +282,7 @@ export default function Hero({ profile, started }) {
             </p>
             <motion.div style={{ height: mStatsH, opacity: statsO }} className="overflow-hidden">
               <div className="pt-4">
-                <p className="whitespace-nowrap font-display text-[clamp(1.1rem,5.1vw,2.1rem)] font-800 leading-none text-ink"><span className="text-accent">{projects.length}</span> real builds to learn from</p>
+                <p className="whitespace-nowrap font-display text-[clamp(1.1rem,5.1vw,2.1rem)] font-800 leading-none text-ink"><span className="text-accent">{profile.students || projects.length}</span> {profile.students ? 'students taught' : 'real builds to learn from'}</p>
                 <p className="mt-2 flex items-center gap-2 text-sm text-ink/70"><MapPin size={15} className="text-accent" /> {profile.location}</p>
               </div>
             </motion.div>

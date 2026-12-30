@@ -9,6 +9,8 @@ export const profile = {
   role: 'AI Trainer & Educator',
   // Shown big in the second stage of the hero.
   roles: ['Generative AI Trainer', 'AI Educator'],
+  // Students taught, e.g. '50+'. Shows in the hero and Journey once filled in; leave '' to hide.
+  students: '',
   location: 'Delhi, India',
   // Hero headline: three lines, alternating lime / white / lime.
   headline: ['I make AI make sense,', 'then help you build', 'something real'],
@@ -144,13 +146,13 @@ export function projectsForSkill(skill) {
 export const experience = [
   {
     id: 'growing-digitally',
-    role: 'AI Engineer & Backend Developer',
+    role: 'AI Educator & AI Engineer',
     org: 'Growing Digitally',
     location: 'Delhi, India',
     period: 'Jul 2025 to Oct 2026',
     teaches: 'n8n flows, RAG chatbots and MCP connectors, explained by the person who built them for working teams.',
-    summary: 'AI agents, n8n automations and RAG chatbots for web and WhatsApp, plus client sites with admin dashboards.',
-    desc: 'Built AI agents, RAG chatbots and lead and content automations that replaced repetitive manual work for client teams, plus client websites with admin dashboards.',
+    summary: 'Worked as an AI educator, and built AI agents, n8n automations, RAG chatbots and websites with admin dashboards.',
+    desc: 'Worked as an AI educator alongside engineering. Built AI agents, RAG chatbots and lead and content automations that replaced repetitive manual work for client teams, plus client websites with admin dashboards.',
     points: [
       'Designed and deployed AI agents and multi-step n8n workflows that handle lead capture, qualification, follow-ups and content operations end to end, replacing repetitive manual work for client teams.',
       'Built a website chatbot powered by RAG and an LLM, with a vector database for knowledge retrieval and n8n orchestration, then extended it into a WhatsApp chatbot on the same retrieval pipeline.',
