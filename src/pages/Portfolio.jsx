@@ -6,7 +6,6 @@ import Nav from '../components/Nav'
 import Hero from '../components/Hero'
 import About from '../components/About'
 import Projects from '../components/Projects'
-import CodingWorld from '../components/CodingWorld'
 import Process from '../components/Process'
 import Principles from '../components/Principles'
 import Experience from '../components/Experience'
@@ -16,9 +15,11 @@ import Taught from '../components/Taught'
 import Tracks from '../components/Tracks'
 import MiniLesson from '../components/MiniLesson'
 import Contact from '../components/Contact'
-import { profile, projects, experience, pitch, featuredProjects, chatbotProjects, explorationProjects, worldProjects, allProjectsOrder } from '../lib/data'
-import WorkRoute from '../components/WorkRoute'
-import { ChatbotsSection, ExplorationsSection, AllProjectsSection } from '../components/Showcases'
+import { profile, experience, pitch, featuredProjects } from '../lib/data'
+import Courses from '../components/Courses'
+import FindProblem from '../components/FindProblem'
+import CaseStudy from '../components/CaseStudy'
+import Roadmap from '../components/Roadmap'
 
 export default function Portfolio() {
   const location = useLocation()
@@ -65,14 +66,13 @@ export default function Portfolio() {
         <Taught />
         <Tracks />
         <MiniLesson />
+        <Courses />
+        <FindProblem />
+        <CaseStudy />
         <Projects projects={featuredProjects} />
         <Process />
-        <WorkRoute projects={projects} />
-        <ChatbotsSection projects={chatbotProjects} />
-        <CodingWorld projects={worldProjects} />
-        <ExplorationsSection projects={explorationProjects} />
-        <AllProjectsSection projects={allProjectsOrder} />
         <Principles />
+        <Roadmap />
         <Skills />
         <Experience items={experience} />
         <Invite />

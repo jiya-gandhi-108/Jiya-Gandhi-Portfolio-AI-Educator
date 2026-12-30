@@ -123,7 +123,7 @@ export default function Projects({ projects = [] }) {
     <section id="work" className="wrap py-16 sm:py-24">
       <MaskHeading text="Real problems, solved" accent={[2]} />
       <FadeUp>
-        <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/70">I teach from work that fixed something. Here’s what was wrong, what changed, and what you can learn from it.</p>
+        <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/70">Five systems I built and now teach from. Here’s what was wrong, what changed, and what you can learn from each one.</p>
       </FadeUp>
       <div className="mt-10">
         {projects.map((p, i) => <ProjectRow key={p.id} project={p} index={i} />)}

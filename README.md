@@ -1,6 +1,6 @@
 # Jiya Gandhi: AI Trainer & Educator
 
-Portfolio site for teaching AI. Same black + lime look, motion and projects as the
+Portfolio site for teaching AI. Same black + lime look and motion as the
 [original portfolio](https://jiya-gandhi-portfolio.vercel.app/), rebuilt around teaching.
 **Vite + React + Tailwind + framer-motion**. Fully static: no database, no environment variables.
 
@@ -21,14 +21,12 @@ Deploy: import the repo in Vercel and keep the defaults (it detects Vite).
 | Name, headline, email, phone, WhatsApp, Instagram, LinkedIn, GitHub | `src/lib/data.js` → `profile` |
 | Journey (`teaches` = what that role brings to a lesson) | `src/lib/data.js` → `experience` |
 | Skills | `src/lib/data.js` → `skillGroups` |
-| Projects (text, links, stack) | `src/data/projects.json`, images in `public/projects/` |
-| Which projects show in which section | `src/lib/data.js` → `chatbotProjects`, `explorationProjects`, `worldProjects`, `allProjectsOrder` |
+| The 5 projects (text, links, stack; `featured_order` sets the order) | `src/data/projects.json`, images in `public/projects/` |
+| Courses, career roadmap, case study, problem questions | `src/data/teaching.js` → `courses`, `careers`, `myPath`, `caseStudy`, `problemQuestions` |
 | The one-minute lesson (document, questions, search) | `src/lib/miniRag.js` |
-| Learning route map | `STOPS` in `src/components/WorkRoute.jsx` |
 | Portrait / CV | `public/assets/jiya-cutout.webp`, `public/Jiya_Gandhi_Resume.pdf` (source: `resume/resume.html`) |
 
-Adding a project: add it to `projects.json`, add its id to `allProjectsOrder`, and add a `lessons` entry.
-`featured: true` plus `featured_order` puts it in "Projects I teach from".
+Adding a project: add it to `projects.json` with `featured: true`, and add `lessons` and `solved` entries in `teaching.js`.
 
 ## Routes
 `/` home · `/project/:id` · `/journey/:id`

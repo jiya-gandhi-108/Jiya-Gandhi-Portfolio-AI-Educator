@@ -6,9 +6,10 @@ import { waLink } from './FloatingContact'
 
 const links = [
   { href: '/#teach', label: 'What I teach' },
+  { href: '/#courses', label: 'Courses' },
+  { href: '/#case-study', label: 'Case study' },
   { href: '/#work', label: 'Projects' },
-  { href: '/#lesson', label: 'Try a lesson' },
-  { href: '/#experience', label: 'Journey' },
+  { href: '/#roadmap', label: 'Career roadmap' },
   { href: '/#contact', label: 'Contact' },
 ]
 const mobileLinks = [
@@ -16,13 +17,13 @@ const mobileLinks = [
   { href: '/#taught', label: 'Who I\'ve taught' },
   { href: '/#teach', label: 'What I teach' },
   { href: '/#lesson', label: 'Try a lesson' },
-  { href: '/#work', label: 'Real problems, solved' },
+  { href: '/#courses', label: 'Courses' },
+  { href: '/#find', label: 'How I find the problem' },
+  { href: '/#case-study', label: 'Case study' },
+  { href: '/#work', label: 'Projects' },
   { href: '/#process', label: 'How a session runs' },
-  { href: '/#chatbots', label: 'AI chatbots' },
-  { href: '/#archive', label: 'My coding world' },
-  { href: '/#explorations', label: 'UI/UX explorations' },
-  { href: '/#all-projects', label: 'All projects' },
   { href: '/#principles', label: 'How I teach' },
+  { href: '/#roadmap', label: 'Career roadmap' },
   { href: '/#skills', label: 'Stack' },
   { href: '/#experience', label: 'Journey' },
   { href: '/#contact', label: 'Contact' },
@@ -44,7 +45,7 @@ export default function Nav({ profile }) {
           </Link>
 
           <nav className="hidden items-center gap-4 md:flex lg:gap-6" aria-label="Main">
-            {links.map((l) => <a key={l.label} href={l.href} className={`nav-link whitespace-nowrap ${['Journey', 'Contact'].includes(l.label) ? 'hidden lg:inline' : ''}`}>{l.label}</a>)}
+            {links.map((l) => <a key={l.label} href={l.href} className={`nav-link whitespace-nowrap ${['Case study', 'Career roadmap', 'Contact'].includes(l.label) ? 'hidden lg:inline' : ''}`}>{l.label}</a>)}
             <a href="/#join" className="inline-flex items-center whitespace-nowrap rounded-full border border-accent px-3.5 py-1.5 font-display text-[12px] font-700 uppercase text-accent transition-colors hover:bg-accent hover:text-black">Learn with me</a>
           </nav>
 

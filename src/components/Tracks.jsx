@@ -6,8 +6,17 @@ import { tracks } from '../data/teaching'
 import { getProjectById, onImgError } from '../lib/data'
 import { FadeUp, MaskHeading } from './Motion'
 
-// Other sections (the learning route) can open a track: openTrack('rag')
+// Other sections can open a track: openTrack('rag')
 export const openTrack = (id) => window.dispatchEvent(new CustomEvent('open-track', { detail: id }))
+
+function Build({ t, big = false, className = '' }) {
+  return (
+    <div className={`rounded-2xl bg-accent text-black ${big ? 'p-6 sm:p-8' : 'p-5'} ${className}`}>
+      <h4 className="font-display text-lg font-800">You’ll build</h4>
+      <p className={big ? 'mt-2 font-display text-2xl font-700 leading-tight' : 'mt-1 text-base font-500 leading-relaxed'}>{t.build}</p>
+    </div>
+  )
+}
 
 function Panel({ t }) {
   const p = getProjectById(t.project)
@@ -22,12 +31,9 @@ function Panel({ t }) {
             </li>
           ))}
         </ul>
-        <div className="mt-7 rounded-2xl bg-accent p-5 text-black">
-          <h4 className="font-display text-lg font-800">You’ll build</h4>
-          <p className="mt-1 text-base font-500 leading-relaxed">{t.build}</p>
-        </div>
+        {p && <Build t={t} className="mt-7" />}
       </div>
-      {p && (
+      {!p ? <Build t={t} big className="self-start" /> : (
         <Link to={`/project/${p.id}`} className="group block self-start overflow-hidden rounded-2xl border border-line bg-graphite transition-colors hover:border-accent/60">
           <img src={p.image_url} onError={onImgError(p)} alt="" loading="lazy" style={{ objectPosition: p.image_position || 'top' }} className="aspect-[16/10] w-full object-cover" />
           <div className="flex items-start justify-between gap-4 p-5">

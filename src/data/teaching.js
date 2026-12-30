@@ -31,7 +31,6 @@ export const tracks = [
       'What you should never paste into an AI tool',
     ],
     build: 'Your own set of prompts and tools for the work you repeat every week.',
-    project: '4a63acaa-c08b-47fa-8d1e-073ad33b7143',
   },
   {
     id: 'automation',
@@ -44,7 +43,7 @@ export const tracks = [
       'Keeping a person in charge of the risky steps',
     ],
     build: 'A workflow that catches an enquiry, sorts it and drafts the reply.',
-    project: 'gd-website-chatbot',
+    project: '1e75e24a-a587-46d2-84dc-1a1d47b9254d',
   },
   {
     id: 'prompting',
@@ -57,7 +56,6 @@ export const tracks = [
       'Choosing between OpenAI, Claude and Gemini for a task',
     ],
     build: 'A scorer that reads a messy message and returns a rating with its reasons.',
-    project: '1e75e24a-a587-46d2-84dc-1a1d47b9254d',
   },
   {
     id: 'rag',
@@ -70,7 +68,7 @@ export const tracks = [
       'Moving the same bot from a website to WhatsApp',
     ],
     build: 'A chatbot that answers from your own notes and shows where it looked.',
-    project: 'whatsapp-ai-chatbot',
+    project: 'resolveai',
   },
   {
     id: 'agents',
@@ -83,7 +81,7 @@ export const tracks = [
       'Human approval, budgets and MCP connectors',
     ],
     build: 'A small research agent that plans, searches and cites what it found.',
-    project: 'e40d481d-b449-408d-abb0-d905c5585b7b',
+    project: 'resolveai',
   },
   {
     id: 'voice',
@@ -122,7 +120,7 @@ export const tracks = [
       'Docker, deployment and watching the cost',
     ],
     build: 'Your own AI app, tested and live on a link you can share.',
-    project: 'resolveai',
+    project: 'gd-admin-dashboard',
   },
 ]
 
@@ -168,118 +166,6 @@ export const lessons = {
       'Give each role only the access it needs.',
     ],
   },
-  'whatsapp-ai-chatbot': {
-    short: 'RAG, from a question to a grounded answer',
-    points: [
-      'See how a question finds the right piece of a knowledge base.',
-      'Reuse one retrieval pipeline across a website and WhatsApp.',
-      'Turn a casual chat into a structured record with n8n.',
-    ],
-  },
-  'gd-website-chatbot': {
-    short: 'Chatbot design, and when to bring in a person',
-    points: [
-      'Use quick replies so people know what they can ask.',
-      'Keep answers inside what the bot actually knows.',
-      'Design a hand-off to a human that doesn’t feel like a dead end.',
-    ],
-  },
-  'jiya-travel-website': {
-    short: 'Telling a story with scroll and motion',
-    points: [
-      'Tie animation to scroll so it guides the eye.',
-      'Build a full page by hand, without a framework.',
-      'Make a simple form feel like part of the story.',
-    ],
-  },
-  'aarna-real-estate': {
-    short: 'Plain-language search that runs in the browser',
-    points: [
-      'Turn a sentence into search filters without calling an API.',
-      'Handle several currencies without confusing the reader.',
-      'Keep heavy photo galleries clear and easy to browse.',
-    ],
-  },
-  'e40d481d-b449-408d-abb0-d905c5585b7b': {
-    short: 'Multi-agent systems that check their own claims',
-    points: [
-      'Run agents in parallel and merge their results safely.',
-      'Check every claim against a source that was really fetched.',
-      'Set token and cost limits so an agent can’t run away.',
-    ],
-  },
-  '1ec45006-c702-49fe-bec6-6da5aedc04d2': {
-    short: 'Keeping many companies’ data apart in one app',
-    points: [
-      'Use row-level security, so the database itself blocks leaks.',
-      'Prove that isolation with end-to-end tests.',
-      'Put AI features behind their own gateway.',
-    ],
-  },
-  '8d1e13bd-14b5-4def-bfdd-bd77bb835c2b': {
-    short: 'How a CMS works underneath',
-    points: [
-      'Store page content in a database so non-coders can edit it.',
-      'Cover the security basics: CSRF tokens and prepared statements.',
-      'Do a lot with plain PHP and simple hosting.',
-    ],
-  },
-  '88a77dcb-2bfe-4d10-8d78-5caca3e120d5': {
-    short: 'Carts, stock and payments, step by step',
-    points: [
-      'Keep one cart in sync across every page.',
-      'Check stock before checkout, not after payment.',
-      'Follow a Razorpay payment from click to verification.',
-    ],
-  },
-  'kukje-overseas-website': {
-    short: 'Structuring a content-heavy website',
-    points: [
-      'Organise many services so visitors find theirs quickly.',
-      'Connect a public form to a back office.',
-      'Keep live announcements easy to update.',
-    ],
-  },
-  'kukje-admin-dashboard': {
-    short: 'Back offices that non-technical teams can run',
-    points: [
-      'Track the status of every enquiry in one place.',
-      'Build simple editors for posts, banners and tickers.',
-      'Export clean data to CSV.',
-    ],
-  },
-  'neobrutalism-portfolio': {
-    short: 'Committing to one visual style',
-    points: [
-      'Break down what makes neobrutalism work: borders, offsets, flat colour.',
-      'Apply a few rules everywhere, so a page feels consistent.',
-      'Use motion for personality without hurting readability.',
-    ],
-  },
-  'dd36321d-2767-4aa7-bc7b-a7f9f5cac3ea': {
-    short: 'Automation that runs on time, without AI',
-    points: [
-      'Use database triggers and scheduled functions for reminders.',
-      'Send one alert through in-app, push and email.',
-      'See why some problems need a rule and not a model.',
-    ],
-  },
-  'rightland-india': {
-    short: 'Explaining a complex process simply',
-    points: [
-      'Turn a long, technical process into a clear page.',
-      'Decide what a first-time visitor needs to read first.',
-      'Take a site from content to deployment.',
-    ],
-  },
-  '4a63acaa-c08b-47fa-8d1e-073ad33b7143': {
-    short: 'An AI pipeline where each agent has one job',
-    points: [
-      'Split writing into research, outline, draft, edit and SEO.',
-      'Use a vector store as memory for a brand’s voice.',
-      'Run long AI jobs in the background.',
-    ],
-  },
 }
 
 // "Learn with me": ways to learn
@@ -313,4 +199,140 @@ export const training = [
   { title: 'Web Development', meta: 'Diploma course, Codeyoung', when: 'Dec 2020 to Oct 2022' },
   { title: 'National Junior Coding Championship', meta: 'Finalist', when: '2024' },
   { title: 'School Hackathon', meta: 'Winner', when: '2023' },
+]
+
+// "How I find the problem"
+export const problemQuestions = [
+  { q: 'What do you do again and again?', why: 'Repeated work is the first place to look. If it happens every day, fixing it pays off every day.' },
+  { q: 'Where does it slow down or go wrong?', why: 'The annoying step is often not the real one. I follow the task from start to finish until I find where it gets stuck.' },
+  { q: 'Where does the information live?', why: 'In a sheet, an inbox, or one person’s head? A tool can only help if it can reach what it needs.' },
+  { q: 'Does this need AI, or just a rule?', why: 'If a simple rule can do it, use the rule. It’s cheaper, faster and easier to trust.' },
+  { q: 'What should a person still decide?', why: 'Money, hiring and anything you can’t undo stay with a human. We agree on that before we build.' },
+]
+
+// "Case study": told only from what the project does. Add measured numbers here if you have them.
+export const caseStudy = {
+  project: 'a67bb871-153d-4c0d-93cf-356193233e83',
+  title: 'The recruiters who spent their day dialling',
+  intro: 'A business case study. A recruitment team had to speak to every candidate before deciding who was worth a proper interview. The calls ate up hours, and the notes had to be typed up after each one.',
+  hard: [
+    ['Every call is different', 'A fixed form doesn’t work. A good screener listens, then asks the next question based on the answer.'],
+    ['The notes matter as much as the call', 'If the answers don’t reach the hiring system, someone still has to type them in.'],
+    ['Hiring decisions affect people', 'AI can collect answers and suggest a next step. A recruiter should still make the decision.'],
+  ],
+  before: ['Open the candidate’s record', 'Dial the number', 'Ask the same first-round questions', 'Write notes by hand', 'Type everything into the system', 'Decide who moves ahead'],
+  after: [
+    ['Recruiter', 'Picks candidates in Zoho Recruit'],
+    ['AI', 'Calls and asks questions based on the job'],
+    ['AI', 'Follows up on what the candidate says'],
+    ['AI', 'Writes a summary, a rating and a next step'],
+    ['AI', 'Saves it all to Zoho Recruit'],
+    ['Recruiter', 'Reads the summary and decides'],
+  ],
+  result: 'First-round screening now runs without a recruiter on the phone. Six manual steps became two, and both are the ones that need human judgement.',
+  lesson: 'Don’t ask “where can we add AI?”. Write down every step, mark the ones that need a person, and automate what’s left.',
+}
+
+// "Courses": full outlines
+export const courses = [
+  {
+    id: 'ai-tools', title: 'AI tools for everyday work', length: '4 weeks',
+    who: 'Students, teachers and working professionals. No coding.',
+    weeks: [
+      ['Meet the tools', 'What ChatGPT, Claude and Gemini do well, where they fail, and how to pick one for a task.'],
+      ['Ask better', 'Role, context, examples and format. Turn a vague request into a prompt you can reuse.'],
+      ['Use it for real work', 'Research, writing, presentations, planning and spreadsheets, using your own tasks.'],
+      ['Check and stay safe', 'Catch made-up answers, protect private data, and know when not to use AI.'],
+    ],
+    project: 'A personal AI toolkit: your best prompts and tools for five tasks you do every week.',
+  },
+  {
+    id: 'ai-automation', title: 'AI automation for beginners', length: '6 weeks',
+    who: 'Business teams, freelancers and students. No coding to start.',
+    weeks: [
+      ['Find the manual work', 'Map a task step by step and choose what’s worth automating.'],
+      ['Your first workflow', 'Triggers, actions and connecting two apps in n8n.'],
+      ['Work with data', 'Forms, sheets, conditions, and what an API and a webhook are.'],
+      ['Add AI', 'Use a model to sort, summarise and draft inside a workflow.'],
+      ['When things break', 'Errors, retries, alerts, and approval by a person.'],
+      ['Build and present', 'Finish your own workflow, test it and explain it to the group.'],
+    ],
+    project: 'A working automation that takes one manual task off your plate, or your team’s.',
+  },
+  {
+    id: 'python', title: 'Python from zero', length: '8 weeks',
+    who: 'Complete beginners who want to move towards AI.',
+    weeks: [
+      ['First programs', 'Variables, input, output and reading error messages.'],
+      ['Decisions and loops', 'Make a program choose and repeat.'],
+      ['Functions', 'Break a big problem into small, reusable pieces.'],
+      ['Lists and dictionaries', 'Store, search and organise data.'],
+      ['Files and libraries', 'Read real files and use code that others have written.'],
+      ['Talk to the internet', 'APIs, JSON and using live data.'],
+      ['Call an AI model', 'Send a prompt from Python and use the answer in your program.'],
+      ['Final project', 'Plan it, build it, put it on GitHub and explain it.'],
+    ],
+    project: 'A Python app that uses an AI model and has its own page on your GitHub.',
+  },
+  {
+    id: 'java', title: 'Java from zero', length: '8 weeks',
+    who: 'School and college students who want strong programming basics.',
+    weeks: [
+      ['First programs', 'How Java runs, variables, data types and input.'],
+      ['Decisions and loops', 'Conditions, loops and tracing code by hand.'],
+      ['Methods and arrays', 'Reuse code and work with many values at once.'],
+      ['Classes and objects', 'Model real things in code.'],
+      ['Object-oriented ideas', 'Inheritance, interfaces and keeping data safe inside a class.'],
+      ['Collections and errors', 'Lists, maps and handling exceptions.'],
+      ['Files and data', 'Save, load and search records.'],
+      ['Final project', 'Plan it, build it, put it on GitHub and explain it.'],
+    ],
+    project: 'A small Java app, like a library or marks manager, that saves its data.',
+  },
+]
+
+// "Career roadmap": five stages for each goal: [stage, what to do, proof you're ready]
+export const careers = [
+  {
+    id: 'automation', goal: 'AI automation specialist', line: 'You like fixing how work gets done, and you don’t want to code all day.',
+    roles: 'Automation intern, no-code developer, operations associate, freelance automation builder',
+    stages: [
+      ['Learn the basics', 'AI tools, prompting, and mapping a process step by step.', 'You can draw any task as a flow.'],
+      ['Pick up the tools', 'n8n, spreadsheets, forms, webhooks and simple APIs.', 'Three small workflows that run by themselves.'],
+      ['Solve a real problem', 'Automate something for a shop, a teacher, a club or your family’s business.', 'One person who uses it every week.'],
+      ['Show your work', 'Write each one up: the problem, the flow and what changed. Record a two-minute demo.', 'A portfolio with three clear case studies.'],
+      ['Start applying', 'Internships and small paid projects. Lead with the demo, not the certificate.', 'You can explain every step without notes.'],
+    ],
+  },
+  {
+    id: 'ai-dev', goal: 'AI developer', line: 'You want to build chatbots, agents and AI apps yourself.',
+    roles: 'AI intern, junior AI engineer, GenAI developer, junior Python developer',
+    stages: [
+      ['Learn the basics', 'Python until you can solve small problems alone, plus Git and GitHub.', 'Ten small programs on GitHub.'],
+      ['Pick up the tools', 'APIs, databases, FastAPI and calling AI models from code.', 'An app that does something useful with an AI model.'],
+      ['Go deeper', 'RAG, agents and testing AI answers.', 'A chatbot that shows sources and says when it doesn’t know.'],
+      ['Show your work', 'Put two projects online, with a clear README for each.', 'Links that open and work on a phone.'],
+      ['Start applying', 'Internships, open source and junior roles. Practise explaining your choices.', 'You can say why you built it that way.'],
+    ],
+  },
+  {
+    id: 'software', goal: 'Software developer', line: 'You want strong programming skills that work in any industry.',
+    roles: 'Software intern, junior Java or Python developer, backend intern',
+    stages: [
+      ['Learn the basics', 'One language, Java or Python. Don’t switch halfway.', 'You can write a small program without a tutorial.'],
+      ['Pick up the tools', 'Data structures, SQL, Git and testing.', 'Regular problem practice and clean commits.'],
+      ['Build something complete', 'An app with a login, a database and an API.', 'A friend can use it without your help.'],
+      ['Show your work', 'Deploy it, write it up and ask for code reviews.', 'Two finished projects, not ten half-done ones.'],
+      ['Start applying', 'Campus roles, internships and hackathons. Use AI to practise interviews.', 'You can solve a new problem out loud.'],
+    ],
+  },
+]
+
+// Your own route, from the CV
+export const myPath = [
+  ['2020', 'Started a web development diploma course'],
+  ['2022', 'Added Python'],
+  ['2023', 'First freelance projects, then AI and ML'],
+  ['2025', 'Software internship, then AI work at Growing Digitally'],
+  ['Now', 'Teaching students and businesses'],
 ]
